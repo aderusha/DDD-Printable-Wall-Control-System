@@ -4,7 +4,7 @@
 
 Rotate a hanger in 3D, see how the parts fit together and download a complete print kit.
 
-[Build guides](https://derushadigital.com/wallcontrol/#guides) · [Parts library](https://derushadigital.com/wallcontrol/#parts) · [Spacer builder](https://derushadigital.com/wallcontrol/#builder)
+[Build guides](https://derushadigital.com/wallcontrol/#guides) · [Parts library](https://derushadigital.com/wallcontrol/#parts) · [Part builder](https://derushadigital.com/wallcontrol/#builder)
 
 ![Installed DDD Printable Wall Control System](https://github.com/aderusha/DDD-Printable-Wall-Control-System/blob/main/images/installed.jpg?raw=true)
 
